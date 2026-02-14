@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    padding-inline: 1vw;
+}
+
+body {
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.contact-information {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+
+.contacts {
+    display: flex;
+    flex-direction: column;
+}
+
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+p.about {
+    margin-top: 10px;
+}
+
+h2 {
+    margin-top: 15px;
+}
+
+.experience {
+    display: flex;
+}
+
+h3, .data {
+    margin-top: 20px;
+}
+
+.italian {
+    font-style: italic;
+}
+
+li {
+    margin-top: 5px;
+}
+
+li.education, li.skills {
+    list-style-type: none;
+}
